@@ -1,6 +1,6 @@
 # MATlab MEG BIDS
 
-Welcome to **mat-meg-bids**, a collection of MATLAB functions to implement the [MEG-BIDS](https://doi.org/10.1101/172684) specification ([BIDS 1.1.0](http://bids.neuroimaging.io/bids_spec1.1.0.pdf)).
+Welcome to **meg-bids-matlab**, a collection of MATLAB functions to implement the [MEG-BIDS](https://doi.org/10.1101/172684) specification ([BIDS 1.1.0](http://bids.neuroimaging.io/bids_spec1.1.0.pdf)).
 
 
 ## Example script
